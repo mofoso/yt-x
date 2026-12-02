@@ -22,15 +22,15 @@ TXT_FZF_PREVIEW_CHANNEL="Canal"
 TXT_FZF_PREVIEW_DURATION="Duração"
 TXT_FZF_PREVIEW_VIEW_COUNT="Visualizações"
 TXT_FZF_PREVIEW_LIVE_STATUS="Status ao vivo"
-TXT_FZF_PREVIEW_TIMESTAMP="Enviado"
+TXT_FZF_PREVIEW_TIMESTAMP="Publicado"
 TXT_FZF_PREVIEW_CHANNEL_FOLLOWERS="Seguidores"
 
 TXT_ROFI_NOT_CONFIGURED="Rofi não está configurado. Por favor, defina um caminho válido para o arquivo de configuração do rofi no seu config.sh"
 TXT_ROFI_PAGER_MESSAGE="Pressione [Esc] para sair do paginador"
-TXT_ROFI_PAGER_PROMPT="Digite para filtrar linhas..."
+TXT_ROFI_PAGER_PROMPT="Digite para filtrar as linhas"
 
 TXT_MENU_INVALID_ACTION="Ação inválida"
-TXT_EDITOR_NOT_FOUND="Nenhum editor adequado encontrado. Por favor, defina CONFIG_EDITOR para um comando de editor de texto válido ou certifique-se de que \$EDITOR esteja configurado."
+TXT_EDITOR_NOT_FOUND="Nenhum editor adequado encontrado. Por favor, defina CONFIG_EDITOR como um comando de editor de texto válido ou certifique-se de que \$EDITOR esteja configurado."
 
 TXT_YES="s"
 TXT_NO="n"
@@ -38,7 +38,7 @@ TXT_CONFIRM_DEFAULT="Padrão"
 
 TXT_LOADING="Carregando..."
 
-TXT_PREVIEW_CMD_NOT_FOUND="o renderizador de imagens configurado não está instalado ou não está no PATH"
+TXT_PREVIEW_CMD_NOT_FOUND="O renderizador de imagens configurado não está instalado ou não está no PATH"
 TXT_PREVIEW_INSTALL_VIEWER="Por favor, instale um visualizador de imagens no terminal\nuse icat para os terminais kitty e wezterm, ou imgcat, chafa ou viu"
 
 TXT_CONFIG_BROWSER_NOT_SET="Por favor, defina CONFIG_BROWSER para continuar"
@@ -47,7 +47,7 @@ TXT_MY_CMDS_FILE_NOT_FOUND="Você não tem comandos personalizados. Crie-os em $
 TXT_SEARCH_HISTORY_FILE_NOT_FOUND="Você não tem histórico de busca. Comece a pesquisar para gerar o histórico ou edite o arquivo em $CLI_SEARCH_HISTORY_FILE"
 TXT_MY_VIDEOS_FILE_NOT_FOUND="Você não tem vídeos salvos. Comece a salvar vídeos para gerar este arquivo ou edite-o em $CLI_MY_VIDEOS_FILE"
 TXT_MY_PLAYLISTS_FILE_NOT_FOUND="Você não tem playlists personalizadas. Comece a salvá-las para gerar este arquivo ou edite-o em $CLI_MY_PLAYLISTS_FILE"
-TXT_MY_SUBS_FILE_NOT_FOUND="Você não tem inscrições em canais. Por favor, use o menu Miscelânea para adicionar inscrições em $CLI_MY_SUBSCRIPTIONS_FILE"
+TXT_MY_SUBS_FILE_NOT_FOUND="Você não tem inscrições em canais. Por favor, use o menu Diversos para adicionar inscrições em $CLI_MY_SUBSCRIPTIONS_FILE"
 TXT_MY_RECENTS_FILE_NOT_FOUND="Você não tem vídeos recentes. Tente assistir algo primeiro : ). Uma entrada será criada em $CLI_MY_RECENTS_FILE"
 
 TXT_MENU_MAIN_PROMPT_ACTION="Selecione uma ação"
@@ -59,11 +59,11 @@ TXT_MENU_MAIN_SEARCH="Pesquisar"
 TXT_MENU_MAIN_SEARCH_PROMPT="Digite a consulta de busca"
 TXT_MENU_MAIN_SEARCH_OR_HISTORY_PROMPT="Digite a consulta de busca ou selecione do histórico"
 TXT_SEARCH_FILTER_HELP="\
-Filtrar por data de envio –  :hour, :today, :week, :month, :year
-Filtrar por conteúdo      –  :video, :movie, :live, :short, :long
-Filtrar por recursos      –  :4k, :hd, :hdr, :subtitles, :360, :vr, :3d, :local
-Ordenar por               –  :newest, :views, :rating
-Relembrar histórico       –  !1, !2, … (mais recente = 1)"
+Filtrar por data de publicação –  :hour, :today, :week, :month, :year
+Filtrar por conteúdo           –  :video, :movie, :live, :short, :long
+Filtrar por recursos           –  :4k, :hd, :hdr, :subtitles, :360, :vr, :3d, :local
+Ordenar por                    –  :newest, :views, :rating
+Relembrar histórico            –  !1, !2, … (mais recente = 1)"
 TXT_MENU_MAIN_RECENT_SEARCHES="Buscas recentes:"
 TXT_MENU_MAIN_NEW_SEARCH="Nova busca…"
 TXT_MENU_MAIN_WATCH_LATER="Assistir mais tarde"
@@ -72,22 +72,22 @@ TXT_MENU_MAIN_SUBS_FEED="Feed de inscrições"
 TXT_MENU_MAIN_CHANNELS="Canais"
 TXT_MENU_MAIN_CHANNELS_PROMPT="Selecione um canal"
 
-TXT_MENU_MAIN_MY_PLAYLISTS="Playlists personalizadas"
+TXT_MENU_MAIN_MY_PLAYLISTS="Minhas playlists"
 TXT_MENU_MAIN_MY_PLAYLISTS_PROMPT="Selecione uma playlist"
 TXT_MENU_MAIN_LIKED="Vídeos curtidos"
-TXT_MENU_MAIN_MY_VIDEOS="Vídeos salvos"
+TXT_MENU_MAIN_MY_VIDEOS="Meus vídeos"
 TXT_MENU_MAIN_MY_VIDEOS_PROMPT="Selecione um vídeo"
 TXT_MENU_MAIN_HISTORY="Histórico de reprodução"
 TXT_MENU_MAIN_MY_RECENTS="Recentes"
 TXT_MENU_MAIN_CLIPS="Clipes"
 TXT_MENU_MAIN_EDIT_CONFIG="Editar configurações"
-TXT_MENU_MAIN_MISC="Miscelânea"
+TXT_MENU_MAIN_MISC="Diversos"
 
 TXT_MENU_MISC_PROMPT="Selecione uma ação"
 TXT_MENU_MISC_EXPLORE_CHANNELS="Explorar canais"
-TXT_MENU_MISC_EXPLORE_CHANNELS_PROMPT="Digite o nome do canal"
+TXT_MENU_MISC_EXPLORE_CHANNELS_PROMPT="Digite o termo de busca de canais"
 TXT_MENU_MISC_EXPLORE_PLAYLISTS="Explorar playlists"
-TXT_MENU_MISC_EXPLORE_PLAYLISTS_PROMPT="Digite o nome da playlist"
+TXT_MENU_MISC_EXPLORE_PLAYLISTS_PROMPT="Digite o termo de busca de playlists"
 
 TXT_MENU_MISC_EXPLORE_SHORTS="Explorar Shorts"
 TXT_MENU_MISC_EXPLORE_SHORTS_PROMPT="Digite o termo de busca de shorts"
@@ -96,7 +96,7 @@ TXT_MENU_MISC_EXPLORE_MOVIES="Explorar filmes"
 TXT_MENU_MISC_EXPLORE_MOVIES_PROMPT="Digite o termo de busca de filmes"
 
 TXT_MENU_MISC_SEARCH_HISTORY="Histórico de busca"
-TXT_MENU_MISC_SEARCH_HISTORY_PROMPT="Buscar por"
+TXT_MENU_MISC_SEARCH_HISTORY_PROMPT="Pesquisar por"
 TXT_MENU_MISC_CLEAR_SEARCH_HISTORY="Limpar histórico de busca"
 TXT_MENU_MISC_CLEAR_SEARCH_HISTORY_PROMPT="Tem certeza que deseja limpar seu histórico de busca em $CLI_SEARCH_HISTORY_FILE?"
 
@@ -143,7 +143,7 @@ TXT_MENU_CHANNEL_ACTIONS_PROMPT="Selecione uma ação"
 TXT_MENU_CHANNEL_ACTIONS_VIDEOS="Vídeos"
 TXT_MENU_CHANNEL_ACTIONS_FEATURED="Destaques"
 TXT_MENU_CHANNEL_ACTIONS_SEARCH="Pesquisar"
-TXT_MENU_CHANNEL_ACTIONS_SEARCH_PROMPT="Buscar por"
+TXT_MENU_CHANNEL_ACTIONS_SEARCH_PROMPT="Pesquisar por"
 TXT_MENU_CHANNEL_ACTIONS_PLAYLISTS="Playlists"
 TXT_MENU_CHANNEL_ACTIONS_SHORTS="Shorts"
 TXT_MENU_CHANNEL_ACTIONS_STREAMS="Transmissões"
@@ -179,7 +179,7 @@ TXT_MENU_MEDIA_ACTIONS_DOWNLOAD_ALL_AUDIO="Baixar tudo (somente áudio)"
 TXT_MENU_MEDIA_ACTIONS_BROWSER="Abrir no navegador"
 TXT_MENU_MEDIA_ACTIONS_COPY="Copiar URL do vídeo"
 TXT_MENU_MEDIA_ACTIONS_BROWSER_PLAYLIST="Abrir no navegador (playlist)"
-TXT_MENU_MEDIA_ACTIONS_TOGGLE_ENUM="Alternar numeração de downloads"
+TXT_MENU_MEDIA_ACTIONS_TOGGLE_ENUM="Alternar numeração dos downloads"
 TXT_MENU_MEDIA_ACTIONS_SHELL="Shell"
 TXT_MENU_MEDIA_ACTIONS_CHANNEL_NOT_FOUND="Não foi possível determinar a URL do canal para este vídeo"
 TXT_MENU_MEDIA_ACTIONS_OPEN_IN_BROWSER_ERROR="Não foi possível encontrar um abridor de URLs suportado (open, xdg-open, wslview ou cmd.exe)"
@@ -190,16 +190,16 @@ TXT_ENTER_PLAYLIST_TITLE="Digite o título da playlist"
 
 TXT_PLAYER_START_WATCHING="Assistindo agora"
 TXT_PLAYER_START_LISTENING="Ouvindo agora"
-TXT_PLAYER_NOT_FOUND="Nenhum player adequado encontrado. Defina CONFIG_PLAYER para um player válido. Atual: $CONFIG_PLAYER"
+TXT_PLAYER_NOT_FOUND="Nenhum player adequado encontrado. Defina CONFIG_PLAYER como um player válido. Valor atual: $CONFIG_PLAYER"
 TXT_MENU_MEDIA_ACTIONS_PROMPT_SAVE_PLAYLIST="Digite o nome da playlist"
 
 TXT_DOWNLOAD_COMPLETED="Download concluído de "
 
-TXT_UPDATE_ROOT_WARNING="Parece que você instalou $CLI_NAME como root, o que não é recomendado. Ainda deseja atualizar usando sudo? (recomendo reinstalar a cli como usuário não root)"
-TXT_UPDATE_SUDO_MISSING="Permissões insuficientes para atualizar e não foi encontrado sudo no PATH"
+TXT_UPDATE_ROOT_WARNING="Parece que você instalou $CLI_NAME como root, o que não é recomendado. Ainda deseja atualizar usando sudo? (recomendo reinstalar a CLI como usuário não root)"
+TXT_UPDATE_SUDO_MISSING="Permissões insuficientes para atualizar e o sudo não foi encontrado no PATH"
 TXT_UPDATE_SCRIPT_REEXECUTE="O script foi atualizado! Deseja reexecutá-lo?"
 TXT_UPDATE_FAILED="Não foi possível atualizar por algum motivo!"
-TXT_UPDATE_FETCH_FAILED="Algo deu errado ao buscar a atualização, não é possível prosseguir"
+TXT_UPDATE_FETCH_FAILED="Algo deu errado ao buscar a atualização; não é possível prosseguir"
 TXT_UPDATE_FOUND="Uma atualização foi encontrada. Deseja ver as mudanças antes de decidir se vai atualizar?"
 TXT_UPDATE_CONFIRM="Deseja prosseguir com a atualização?"
 TXT_UPDATE_NOT_FOUND="Nenhuma atualização encontrada"
@@ -209,14 +209,14 @@ TXT_DEP_MISSING_YTDLP="yt-dlp não está instalado e é uma dependência princip
 TXT_DEP_MISSING_JQ="jq não está instalado e é uma dependência principal. Instale-o para continuar"
 TXT_DEP_MISSING_FZF="fzf não está instalado e é uma dependência principal. Instale-o para continuar"
 
-TXT_DESKTOP_ENTRY_PROMPT="Para qual launcher você gostaria de configurar uma entrada de desktop"
+TXT_DESKTOP_ENTRY_PROMPT="Para qual launcher você gostaria de configurar uma entrada de desktop?"
 TXT_DESKTOP_ENTRY_COMMENT="Navegue no YouTube pelo terminal e em outros sites que o yt-dlp suporta"
 TXT_LAUNCHER_LABEL_ROFI="rofi"
 TXT_LAUNCHER_LABEL_FZF="fzf"
 TXT_WARNING_NOT_IMPLEMENTED="Este recurso ainda não foi implementado, abra um PR :)"
 
 TXT_APP_USAGE="\
-Um script para navegar no YouTube e em outros sites compatíveis com yt‑dlp pelo terminal.
+Um script para navegar no YouTube e em outros sites compatíveis com o yt-dlp pelo terminal.
 
 Uso: $CLI_NAME [OPÇÕES]
        $CLI_NAME completions [--fish|--bash|--zsh|--help]
@@ -233,23 +233,28 @@ Opções:
   -x, --extension <ext>          Carrega um arquivo de extensão (caminho absoluto ou relativo a $CLI_CONFIG_DIR/extensions)
   -E, --generate-desktop-entry   Imprime um arquivo .desktop na saída padrão e sai
   -U, --update                   Verifica e aplica uma atualização para $CLI_NAME
-  -l, --launcher <launcher>      Lançador de menu: fzf ou rofi
+  -l, --launcher <launcher>      Launcher de menu: fzf, rofi ou gum
   --config-write                 Grava a configuração atual de execução no arquivo de configuração
-  --preview                      Ativa a janela de pré‑visualização (imagens/texto)
-  --no-preview                   Desativa a janela de pré‑visualização
-  --preview-images               Ativa a pré‑visualização de imagens
-  --no-preview-images            Desativa a pré‑visualização de imagens
-  -p, --player <player>          Reprodutor de mídia: mpv, vlc ou tplay
+  --preview                      Ativa a janela de pré-visualização (imagens/texto)
+  --no-preview                   Desativa a janela de pré-visualização
+  --preview-images               Ativa a pré-visualização de imagens
+  --no-preview-images            Desativa a pré-visualização de imagens
+  -p, --player <player>          Player de mídia: mpv, vlc ou tplay
   --mpv-args                     Passa argumentos personalizados para o mpv em tempo de execução
   --vlc-args                     Passa argumentos personalizados para o vlc
   --tplay-args                   Passa argumentos personalizados para o tplay
-  --disown-player                Desvincula o processo do reprodutor do terminal
-  --no-disown-player             Mantém o reprodutor vinculado (padrão)
+  --disown-player                Desvincula o processo do player do terminal
+  --no-disown-player             Mantém o player vinculado (padrão)
+  --mpv-activity-name            Passa um nome de atividade personalizado no Android para o mpv
+  --vlc-activity-name            Passa um nome de atividade personalizado no Android para o vlc
   --rofi-theme-main <caminho>    Caminho para o arquivo de tema principal do rofi
-  --rofi-theme-preview <caminho> Caminho para o tema de pré‑visualização do rofi
+  --rofi-theme-preview <caminho> Caminho para o tema de pré-visualização do rofi
   --rofi-theme-prompt <caminho>  Caminho para o tema de prompt do rofi
   --rofi-theme-confirm <caminho> Caminho para o tema de confirmação do rofi
   --rofi-theme-pager <caminho>   Caminho para o tema do paginador do rofi
+  -xargs, --extension-arguments <args>  Argumentos a serem passados para a extensão cmd;
+                                        todo argumento passado depois disso é automaticamente considerado
+                                        destinado ao processamento por uma extensão (disponível via a variável de ambiente somente leitura CLI_EXTENSION_CMDLINE_ARGS)
 
 ────────────────────────────────────────────────────────────────────
 Atalhos diretos para ações de mídia (pula o menu de ação de mídia):
@@ -280,13 +285,13 @@ Atalhos diretos de menu
   -sv, --saved-video <título>    Abre um vídeo salvo específico pelo título
   --feed                         Abre seu feed personalizado
   --subscriptions-feed           Mostra os vídeos mais recentes das inscrições
-  --watch-later                  Abre a playlist \"Assistir mais tarde\"
+  --watch-later                  Abre a playlist Assistir mais tarde
   --playlists                    Mostra playlists salvas do YouTube
   --custom-playlists             Navega pelas playlists personalizadas que você salvou
   --saved                        Abre vídeos salvos
   --recent                       Mostra vídeos assistidos recentemente
   --liked                        Abre sua playlist de vídeos curtidos
-  --watch-history                Mostra seu histórico de visualização
+  --watch-history                Mostra seu histórico de reprodução
   --clips                        Navega pelos seus clipes
   --new-custom-cmd               Vai direto para a criação de um comando personalizado
   --custom-cmds                  Executa um comando personalizado existente
@@ -294,14 +299,14 @@ Atalhos diretos de menu
   --edit-search-history          Edita o arquivo de histórico de buscas
   --edit-custom-playlists        Edita o arquivo JSON de playlists personalizadas
   --edit-mpv-config              Edita o arquivo de configuração do mpv
-  --edit-yt-dlp-config           Edita o arquivo de configuração do yt‑dlp
+  --edit-yt-dlp-config           Edita o arquivo de configuração do yt-dlp
   --edit-custom-cmds             Edita o arquivo JSON de comandos personalizados
 
 ────────────────────────────────────────────────────────────────────
 Subcomandos:
   channels                       Navega ou pesquisa dentro de um canal específico
     -n, --name <canal>           Escolhe o canal pelo nome (correspondência exata)
-    -s, --search <consulta>      Pesquisa nos envios do canal
+    -s, --search <consulta>      Pesquisa nos vídeos publicados pelo canal
     -v, --videos                 Lista os vídeos do canal
     -f, --featured               Mostra as playlists em destaque do canal
     -p, --playlists              Lista as playlists do canal
@@ -323,7 +328,7 @@ Exemplos:
   $CLI_NAME -s 'trailer onepiece elbaf'     # Pesquisa imediatamente
   $CLI_NAME -sp 'tutorial rust'             # Pesquisa playlists imediatamente
   $CLI_NAME -sc 'aprender programação'      # Pesquisa canais imediatamente
-  $CLI_NAME --launcher rofi --preview --preview-images       # Usa rofi com pré‑visualizações
+  $CLI_NAME --launcher rofi --preview --preview-images       # Usa rofi com pré-visualizações
 
   # Atalhos para ações de mídia
   $CLI_NAME --play                          # Reproduz o vídeo selecionado (seleção interativa)
@@ -359,8 +364,8 @@ Exemplos:
   $CLI_NAME --cmd-exit channels -n 'freeCodeCamp.org' # útil para criar apelidos, ex: atalho para ir sempre ao canal freecodecamp
   $CLI_NAME --launcher rofi --cmd-exit channels -n 'freeCodeCamp.org' # ou como um aplicativo, ex: 'freecodecamp-app'
 
-Para mais detalhes visite a FAQ:
-  https://github.com/Benexl/yt-x#-frequently-asked-questions-faq"
+Em caso de dúvidas, entre no servidor do Discord $CLI_DISCORD_URL
+ou leia o readme e especialmente a seção de FAQ em $CLI_REPO_URL"
 
 TXT_APP_USAGE_CHANNELS="\
 Navegue por canais do YouTube ou pesquise dentro deles diretamente pela linha de comando.
@@ -369,8 +374,8 @@ Uso: $CLI_NAME channels [OPÇÕES]
 
 Opções:
   -n, --name <canal>        Especifica o nome do canal (correspondência exata, sensível a maiúsculas)
-  -s, --search <consulta>   Pesquisa nos envios do canal
-  -v, --videos              Lista os vídeos enviados pelo canal
+  -s, --search <consulta>   Pesquisa nos vídeos publicados pelo canal
+  -v, --videos              Lista os vídeos publicados pelo canal
   -f, --featured            Mostra as playlists em destaque do canal
   -p, --playlists           Lista as playlists do canal
   -sh, --shorts             Mostra os vídeos curtos (shorts) do canal
@@ -390,7 +395,7 @@ Se --name for omitido, você será solicitado a escolher um canal de suas inscri
 Se --name for fornecido sem uma ação, o menu interativo do canal será aberto.
 
 Nota: O nome do canal deve corresponder exatamente ao que aparece em suas inscrições.
-      Use o recurso Miscelânea → Explorar Canais se você ainda não se inscreveu."
+      Use o recurso Diversos → Explorar canais se você ainda não se inscreveu."
 
 TXT_APP_USAGE_COMPLETIONS="\
 Gera definições de completions para $CLI_NAME
