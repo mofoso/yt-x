@@ -5,6 +5,7 @@
 # ==============================================================================
 
 TXT_BYEBYE="Tenha um ótimo dia"
+TXT_NO_TERMINAL_EXEC="Nenhum emulador de terminal compatível encontrado para executar comandos. Defina CONFIG_TERMINAL_EXEC como um comando de terminal válido. Valor atual: $CONFIG_TERMINAL_EXEC"
 
 TXT_STATE_MALFORMED_CURRENT="Estado malformado. Confirme o conteúdo de: $CLI_CURRENT_STATE_DIR/$STATE_CURRENT"
 
@@ -37,16 +38,17 @@ TXT_CONFIRM_DEFAULT="Padrão"
 
 TXT_LOADING="Carregando..."
 
-TXT_PREVIEW_INSTALL_VIEWER="por favor instale um visualizador de imagens no terminal\nuse icat para terminal kitty e wezterm ou imgcat ou chafa"
+TXT_PREVIEW_CMD_NOT_FOUND="o renderizador de imagens configurado não está instalado ou não está no PATH"
+TXT_PREVIEW_INSTALL_VIEWER="Por favor, instale um visualizador de imagens no terminal\nuse icat para os terminais kitty e wezterm, ou imgcat, chafa ou viu"
 
 TXT_CONFIG_BROWSER_NOT_SET="Por favor, defina CONFIG_BROWSER para continuar"
 
-TXT_CUSTOM_CMDS_FILE_NOT_FOUND="Você não tem comandos personalizados. Crie-os em $CLI_CUSTOM_CMDS_FILE ou use a interface"
+TXT_MY_CMDS_FILE_NOT_FOUND="Você não tem comandos personalizados. Crie-os em $CLI_MY_CMDS_FILE ou use a interface"
 TXT_SEARCH_HISTORY_FILE_NOT_FOUND="Você não tem histórico de busca. Comece a pesquisar para gerar o histórico ou edite o arquivo em $CLI_SEARCH_HISTORY_FILE"
-TXT_SAVED_VIDEOS_FILE_NOT_FOUND="Você não tem vídeos salvos. Comece a salvar vídeos para gerar este arquivo ou edite-o em $CLI_SAVED_VIDEOS_FILE"
-TXT_CUSTOM_PLAYLISTS_FILE_NOT_FOUND="Você não tem playlists personalizadas. Comece a salvá-las para gerar este arquivo ou edite-o em $CLI_CUSTOM_PLAYLISTS_FILE"
-TXT_SUBS_FILE_NOT_FOUND="Você não tem inscrições em canais. Por favor, use o menu miscelânea para adicionar inscrições em $CLI_SUBSCRIPTIONS_FILE"
-TXT_RECENT_FILE_NOT_FOUND="Você não tem vídeos recentes. Tente assistir algo primeiro : ). Uma entrada será criada em $CLI_RECENT_FILE"
+TXT_MY_VIDEOS_FILE_NOT_FOUND="Você não tem vídeos salvos. Comece a salvar vídeos para gerar este arquivo ou edite-o em $CLI_MY_VIDEOS_FILE"
+TXT_MY_PLAYLISTS_FILE_NOT_FOUND="Você não tem playlists personalizadas. Comece a salvá-las para gerar este arquivo ou edite-o em $CLI_MY_PLAYLISTS_FILE"
+TXT_MY_SUBS_FILE_NOT_FOUND="Você não tem inscrições em canais. Por favor, use o menu Miscelânea para adicionar inscrições em $CLI_MY_SUBSCRIPTIONS_FILE"
+TXT_MY_RECENTS_FILE_NOT_FOUND="Você não tem vídeos recentes. Tente assistir algo primeiro : ). Uma entrada será criada em $CLI_MY_RECENTS_FILE"
 
 TXT_MENU_MAIN_PROMPT_ACTION="Selecione uma ação"
 TXT_MENU_MAIN="Menu Principal"
@@ -70,18 +72,16 @@ TXT_MENU_MAIN_SUBS_FEED="Feed de Inscrições"
 TXT_MENU_MAIN_CHANNELS="Canais"
 TXT_MENU_MAIN_CHANNELS_PROMPT="Selecionar Canal"
 
-TXT_MENU_MAIN_CUSTOM_PLAYLISTS="Playlists Personalizadas"
-TXT_MENU_MAIN_CUSTOM_PLAYLISTS_PROMPT="Selecionar Playlist"
+TXT_MENU_MAIN_MY_PLAYLISTS="Playlists Personalizadas"
+TXT_MENU_MAIN_MY_PLAYLISTS_PROMPT="Selecionar Playlist"
 TXT_MENU_MAIN_LIKED="Vídeos Curtidos"
-TXT_MENU_MAIN_SAVED="Vídeos Salvos"
-TXT_MENU_MAIN_SAVED_PROMPT="Selecionar vídeo"
+TXT_MENU_MAIN_MY_VIDEOS="Vídeos Salvos"
+TXT_MENU_MAIN_MY_VIDEOS_PROMPT="Selecionar vídeo"
 TXT_MENU_MAIN_HISTORY="Histórico de Reprodução"
-TXT_MENU_MAIN_RECENT="Recentes"
+TXT_MENU_MAIN_MY_RECENTS="Recentes"
 TXT_MENU_MAIN_CLIPS="Clipes"
 TXT_MENU_MAIN_EDIT_CONFIG="Editar Configurações"
 TXT_MENU_MAIN_MISC="Miscelânea"
-
-TXT_MENU_PROMPT_SEARCH="Digite a consulta de busca"
 
 TXT_MENU_MISC_PROMPT="Selecione uma ação"
 TXT_MENU_MISC_EXPLORE_CHANNELS="Explorar Canais"
@@ -150,7 +150,7 @@ TXT_MENU_CHANNEL_ACTIONS_STREAMS="Transmissões"
 TXT_MENU_CHANNEL_ACTIONS_PODCASTS="Podcasts"
 TXT_MENU_CHANNEL_ACTIONS_SUBSCRIBE="Inscrever-se"
 TXT_MENU_CHANNEL_ACTIONS_OPEN_IN_BROWSER="Abrir no Navegador"
-TXT_MENU_CHANNEL_ACTIONS_SUBSCRIBE_CONFIRM="Gostaria de importar suas inscrições do YouTube primeiro? Você não poderá fazer isso novamente a menos que apague $CLI_SUBSCRIPTIONS_FILE"
+TXT_MENU_CHANNEL_ACTIONS_SUBSCRIBE_CONFIRM="Gostaria de importar suas inscrições do YouTube primeiro? Você não poderá fazer isso novamente a menos que apague $CLI_MY_SUBSCRIPTIONS_FILE"
 
 TXT_MENU_PLAYLISTS_EXPLORER_PROMPT="Selecionar Playlist"
 
@@ -177,11 +177,13 @@ TXT_MENU_MEDIA_ACTIONS_DOWNLOAD_ALL="Baixar Tudo"
 TXT_MENU_MEDIA_ACTIONS_DOWNLOAD_AUDIO="Baixar (Somente Áudio)"
 TXT_MENU_MEDIA_ACTIONS_DOWNLOAD_ALL_AUDIO="Baixar Tudo (Somente Áudio)"
 TXT_MENU_MEDIA_ACTIONS_BROWSER="Abrir no Navegador"
+TXT_MENU_MEDIA_ACTIONS_COPY="Copiar URL do vídeo"
 TXT_MENU_MEDIA_ACTIONS_BROWSER_PLAYLIST="Abrir no Navegador (Playlist)"
 TXT_MENU_MEDIA_ACTIONS_TOGGLE_ENUM="Alternar Numeração de Downloads"
 TXT_MENU_MEDIA_ACTIONS_SHELL="Shell"
 TXT_MENU_MEDIA_ACTIONS_CHANNEL_NOT_FOUND="Não foi possível determinar a URL do canal para este vídeo"
 TXT_MENU_MEDIA_ACTIONS_OPEN_IN_BROWSER_ERROR="Não foi possível encontrar um abridor de URLs suportado (open, xdg-open, wslview ou cmd.exe)"
+TXT_MENU_MEDIA_ACTIONS_COPY_VIDEO_URL_ERROR="Não foi possível encontrar um gerenciador de área de transferência válido (mac: pbcopy, android: termux-clipboard-set, linux: wl-clipboard ou xclip)"
 TXT_MENU_MEDIA_ACTIONS_SUBSCRIBE_UNSUPPORTED="Contribua com o projeto adicionando este recurso"
 
 TXT_ENTER_PLAYLIST_TITLE="Digite o título da playlist"
@@ -202,6 +204,7 @@ TXT_UPDATE_FOUND="Uma atualização foi encontrada. Deseja ver as mudanças ante
 TXT_UPDATE_CONFIRM="Deseja prosseguir com a atualização?"
 TXT_UPDATE_NOT_FOUND="Nenhuma atualização encontrada"
 
+TXT_DEP_MISSING_DIFF="Não foi possível encontrar o kitten diff ou o diff no PATH. Instale um deles para visualizar os diffs da atualização"
 TXT_DEP_MISSING_YTDLP="yt-dlp não está instalado e é uma dependência principal. Instale-o para continuar"
 TXT_DEP_MISSING_JQ="jq não está instalado e é uma dependência principal. Instale-o para continuar"
 TXT_DEP_MISSING_FZF="fzf não está instalado e é uma dependência principal. Instale-o para continuar"
@@ -210,6 +213,7 @@ TXT_DESKTOP_ENTRY_PROMPT="Para qual launcher você gostaria de configurar uma en
 TXT_DESKTOP_ENTRY_COMMENT="Navegue no YouTube pelo terminal e em outros sites que o yt-dlp suporta"
 TXT_LAUNCHER_LABEL_ROFI="rofi"
 TXT_LAUNCHER_LABEL_FZF="fzf"
+TXT_WARNING_NOT_IMPLEMENTED="Este recurso ainda não foi implementado, abra um PR :)"
 
 TXT_APP_USAGE="\
 Um script para navegar no YouTube e em outros sites compatíveis com yt‑dlp pelo terminal.
@@ -249,7 +253,7 @@ Opções:
 
 ────────────────────────────────────────────────────────────────────
 Atalhos diretos para ações de mídia (pula o menu de ação de mídia):
-  -me, --media-exit              Sai após executar uma ação de mídia (assistir, ouvir etc.)
+  -me, --media-exit              Sai após executar uma ação de mídia (assistir, ouvir, etc.)
   --play                         Reproduz imediatamente o vídeo selecionado (você ainda escolhe na lista)
   --play-all                     Reproduz imediatamente toda a playlist (implica --playlist-skip)
   --listen                       Ouve imediatamente o áudio do vídeo selecionado
