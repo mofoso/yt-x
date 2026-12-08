@@ -4,7 +4,7 @@
 # yt-x Brazilian Portuguese Language Extension (br.lang)
 # ==============================================================================
 
-TXT_BYEBYE="Tenha um ótimo dia"
+TXT_BYEBYE="Tenha um ótimo dia,"
 TXT_NO_TERMINAL_EXEC="Nenhum emulador de terminal compatível encontrado para executar comandos. Defina CONFIG_TERMINAL_EXEC como um comando de terminal válido. Valor atual: $CONFIG_TERMINAL_EXEC"
 
 TXT_STATE_MALFORMED_CURRENT="Estado malformado. Confirme o conteúdo de: $CLI_CURRENT_STATE_DIR/$STATE_CURRENT"
